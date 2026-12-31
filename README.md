@@ -25,8 +25,8 @@ budgets, and the agentic architectures that carry them into production.
 
 ## Research
 
-**Domain-specific evaluation and optimization of deep super-resolution models for streaming film cover restoration**
-Rodríguez, N., Patricio, M. Á., Berlanga, A., & Molina López, J. M. (2026)
+**Domain-specific evaluation and optimization of deep super-resolution models for streaming film cover restoration**<br>
+Rodríguez, N., Patricio, M. Á., Berlanga, A., & Molina López, J. M. (2026)<br>
 SSRN preprint, under review — [doi.org/10.2139/ssrn.7075310](https://doi.org/10.2139/ssrn.7075310)
 
 Nine super-resolution architectures — CNN, GAN, transformer, diffusion and graph-based
@@ -54,6 +54,7 @@ Bachelor's thesis, *Upscaling of Old TV Cover Images*, graded 9.1/10.
 > and business metrics are deliberately omitted here.
 
 **Multi-agent B2B tender platform** — co-led, in production
+
 A ten-service system on GKE that analyses public tender documents and drafts structured
 responses across four specialised phases. Google ADK and Deep Agents over LangGraph with
 asynchronous PostgreSQL checkpointing, the AG-UI protocol, and a Next.js 15 / React 19 /
@@ -63,17 +64,20 @@ async connection pooling, event-loop starvation fixes, container security harden
 2,500 lines of tests.
 
 **Conversational NLP2SQL assistant** — sole author
+
 Natural-language querying over BigQuery, built full-stack on FastAPI and LangGraph with the A2A
 protocol and a sidecar SQL-generator agent. Every generated query is validated deterministically
 through its AST with sqlglot before execution. Google OAuth 2.0 / PKCE authentication, tracing
 through LiteLLM and Langfuse.
 
 **Commercial intelligence pipeline** — sole author
+
 A daily Kubernetes CronJob that extracts public tenders, filters them with an LLM, matches them
 to accounts through LLM-guided SQL over BigQuery, and distributes generated summaries via the
 Microsoft Graph API.
 
 **Multimodal vision screening** — sole author
+
 Automated validation of field photographs of telecom installations, combining Gemini Flash,
 Cloud Vision OCR and an LLM-as-a-judge consensus to reject illegible or non-compliant evidence.
 Reached 100% accuracy on its validation benchmark after nine prompt iterations.
@@ -91,15 +95,16 @@ figure stated.
 | Measure | Count | Scope |
 |---|---|---|
 | Pull requests merged | **210** | all-time — 209 in private repositories, 1 public |
-| Pull requests reviewed | **86** | authored by other people, Oct 2025 – Dec 2026 |
-| Commits | **245** | private repositories, default branches only — feature-branch work is not counted |
+| Pull requests reviewed | **86** | authored by other people, Sep 2025 – Dec 2026 |
+| Commits | **245** | my employer's repositories, default branches only — feature-branch work is not counted |
 | Production repositories | **4** | infrastructure, Kubernetes platform, data warehouse, BI/AI services |
-| Private contributions in 2026 | **470** of 490 | as published on my own contribution graph |
+| Private contributions during 2026 | **471** of 492 | as published on my own contribution graph |
 
-Exactly one of my merged pull requests is public. The **Pull Shark** achievement on this profile
-was therefore earned almost entirely on work you cannot see — GitHub is attesting to the volume,
-not me. The same is true of the green squares below: the contribution graph already publishes
-the private counts, day by day.
+209 of my 210 merged pull requests are in private repositories. The **Pull Shark** achievement
+on this profile is at silver tier, which GitHub awards at 128 merged pull requests — so it was
+earned almost entirely on work you cannot see. GitHub is attesting to the volume, not me.
+The same is true of the green squares below: the contribution graph already publishes the
+private counts, day by day.
 
 <p align="center">
   <img alt="Contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NataaNK&theme=github">
@@ -109,7 +114,7 @@ the private counts, day by day.
 
 **Languages, frameworks and infrastructure**
 
-[![Core stack](https://skillicons.dev/icons?i=py,ts,js,java,c,cpp,cs,go,r,matlab,html,css,nodejs,react,nextjs,tailwind,fastapi,spring,postgres,redis,docker,kubernetes,gcp,aws,terraform,linux,git,githubactions,grafana,pytorch,tensorflow,sklearn&perline=11)](https://skillicons.dev)
+[![Core stack](https://skillicons.dev/icons?i=py,ts,js,java,c,cpp,go,r,matlab,html,css,nodejs,react,nextjs,tailwind,fastapi,spring,postgres,redis,docker,kubernetes,gcp,aws,terraform,linux,git,githubactions,grafana,pytorch,tensorflow,sklearn&perline=11)](https://skillicons.dev)
 
 **AI, agents and LLMOps**
 
@@ -150,13 +155,13 @@ GANs, CNNs, transformers, distributed systems and applied cryptography.*
 
 ## Experience
 
-**AI Tech Specialist — Data & AI Enablers** · Orange España, AI Center of Excellence
+**AI Tech Specialist — Data & AI Enablers** · Orange España, AI Center of Excellence<br>
 *Sep 2025 – present · Madrid, Spain*
 
-**AI Research Assistant** · Universidad Carlos III de Madrid, Applied AI Group (GIAA)
+**AI Research Assistant** · Universidad Carlos III de Madrid, Applied AI Group (GIAA)<br>
 *Oct 2024 – Jun 2025 · Madrid, Spain — UC3M–MasOrange research chair*
 
-**Software Engineering Intern** · Dynamic Gravity Systems
+**Software Engineering Intern** · Dynamic Gravity Systems<br>
 *Jun 2024 – Sep 2024 · Broomfield, Colorado, USA*
 Embedded data logging for airborne, marine and underwater gravimeters, in collaboration with the
 Woods Hole Oceanographic Institution — Raspberry Pi, Go, Linux and MATLAB instrument calibration
@@ -164,9 +169,9 @@ over serial and 1 PPS signals, plus Java/Spring Boot work on the company's web p
 
 ## Education
 
-**BSc Computer Science and Engineering** — Universidad Carlos III de Madrid, 2021–2025
-Grade 8.23/10. Eight *Matrículas de Honor*, a distinction Spanish universities may award to at
-most 5% of the students enrolled in a course — in Statistics, Data Analysis, Software Engineering,
+**BSc Computer Science and Engineering** — Universidad Carlos III de Madrid, 2021–2025<br>
+Grade 8.23/10. Eight *Matrículas de Honor*, a distinction awarded only for a grade of 9.0 or
+above and to at most 5% of the students enrolled in a subject — in Statistics, Data Analysis, Software Engineering,
 Distributed Systems, Computer Technology, Cryptography and Computer Security, Computer Networks,
 and Writing and Communication Skills.
 
@@ -174,5 +179,5 @@ Languages: Spanish and Catalan (native), English (C1).
 
 ---
 
-<sub>The forked repositories on this account are the super-resolution model implementations I
-benchmarked for the paper above.</sub>
+<sub>Most of the forks on this account are the super-resolution and image-restoration
+implementations I read and evaluated while writing the paper above.</sub>
