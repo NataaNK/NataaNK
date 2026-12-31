@@ -114,7 +114,7 @@ private counts, day by day.
 
 **Languages, frameworks and infrastructure**
 
-[![Core stack](https://skillicons.dev/icons?i=py,ts,js,java,c,cpp,go,r,matlab,html,css,nodejs,react,nextjs,tailwind,fastapi,spring,postgres,redis,docker,kubernetes,gcp,aws,terraform,linux,git,githubactions,grafana,pytorch,tensorflow,sklearn&perline=11)](https://skillicons.dev)
+[![Core stack](https://skillicons.dev/icons?i=py,ts,js,java,c,cpp,cs,go,r,matlab,html,css,nodejs,react,nextjs,tailwind,fastapi,spring,postgres,redis,docker,kubernetes,gcp,aws,terraform,linux,git,githubactions,grafana,pytorch,tensorflow,sklearn&perline=11)](https://skillicons.dev)
 
 **AI, agents and LLMOps**
 
