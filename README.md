@@ -1,3 +1,48 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tiny-room-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tiny-room-light.svg">
+    <img alt="Natalia's AI Studio — Animated Pixel-Art Room with live Madrid weather" src="./assets/tiny-room-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-card-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-card-light.svg">
+    <img alt="GitHub Stats (public + private)" src="./assets/stats-card-dark.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-card-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-card-light.svg">
+    <img alt="Most Used Languages" src="./assets/langs-card-dark.svg" width="49%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-card-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/streak-card-light.svg">
+    <img alt="Contribution Streak & 12-Week Pulse" src="./assets/streak-card-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-graph-light.svg">
+    <img alt="16-Week Contribution Activity Wave" src="./assets/activity-graph-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
+    <img alt="Contribution Snake Animation" src="./assets/snake-dark.svg" width="100%">
+  </picture>
+</p>
+
 <h1 align="center">Natalia Rodríguez Navarro</h1>
 
 <p align="center">

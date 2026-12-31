@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 164" width="840" height="164" role="img" aria-label="Contribution Streak and Cadence">
+  <defs>
+    <linearGradient id="streakGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B87338"/>
+      <stop offset="50%" stop-color="#C42E58"/>
+      <stop offset="100%" stop-color="#8C1D3D"/>
+    </linearGradient>
+    <style>
+      .sring {
+        stroke-dasharray: 226.2;
+        stroke-dashoffset: 226.2;
+        animation: sfill 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes sfill { to { stroke-dashoffset: 167.4; } }
+      .flame { animation: flicker 2.2s ease-in-out infinite; transform-origin: 420px 34px; }
+      @keyframes flicker { 0%,100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.12); opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="162" rx="12" fill="#FFFFFF" stroke="#E5C8D2" stroke-width="1.5"/>
+
+  <!-- Dividers -->
+  <line x1="278" y1="22" x2="278" y2="142" stroke="#EEDAE1" stroke-width="1.2"/>
+  <line x1="562" y1="22" x2="562" y2="142" stroke="#EEDAE1" stroke-width="1.2"/>
+
+  <!-- Left Panel: Total Contributions -->
+  <text x="140" y="38" text-anchor="middle" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" letter-spacing="1.2" fill="#C42E58">TOTAL CONTRIBUTIONS</text>
+  <text x="140" y="92" text-anchor="middle" font-size="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="800" fill="#261019">1,295</text>
+  <text x="140" y="118" text-anchor="middle" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6E4958">Nov 28, 2021 – Present</text>
+  <text x="140" y="138" text-anchor="middle" font-size="10.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#B87338">510 in 2026 (478 private)</text>
+
+  <!-- Center Panel: Longest Streak Ring -->
+  <g transform="translate(420, 74)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#F4DEE6" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="url(#streakGrad)" stroke-width="6.5"
+            stroke-linecap="round" transform="rotate(-90)" class="sring"/>
+    <text x="0" y="8" text-anchor="middle" font-size="25" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="800" fill="#261019">8d</text>
+  </g>
+  <!-- Flame icon at top of ring -->
+  <path class="flame" d="M420 22 C424 28, 427 31, 425 36 C424 39, 422 40, 420 40 C418 40, 416 39, 415 36 C413 31, 416 28, 420 22 Z" fill="#B87338"/>
+  <text x="420" y="130" text-anchor="middle" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" letter-spacing="1" fill="#C42E58">LONGEST STREAK</text>
+  <text x="420" y="146" text-anchor="middle" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6E4958">Dec 08, 2023 → Dec 15, 2023</text>
+
+  <!-- Right Panel: 2026 Velocity & 12-Week Pulse -->
+  <text x="701" y="38" text-anchor="middle" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" letter-spacing="1.2" fill="#C42E58">2026 PEAK &amp; 12W PULSE</text>
+  <text x="610" y="68" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">Best Day</text>
+  <text x="794" y="68" text-anchor="end" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#B87338">21 contribs</text>
+  <text x="610" y="88" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">Current Streak</text>
+  <text x="794" y="88" text-anchor="end" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#261019">1 days</text>
+  <rect x="610" y="127" width="10" height="5" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="626" y="128" width="10" height="4" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="642" y="128" width="10" height="4" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="658" y="128" width="10" height="4" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="674" y="126" width="10" height="6" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="690" y="126" width="10" height="6" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="706" y="98" width="10" height="34" rx="3" fill="#B87338" opacity="0.92"/><rect x="722" y="109" width="10" height="23" rx="3" fill="#C42E58" opacity="0.92"/><rect x="738" y="127" width="10" height="5" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="754" y="124" width="10" height="8" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="770" y="128" width="10" height="4" rx="3" fill="#8C1D3D" opacity="0.92"/><rect x="786" y="98" width="10" height="34" rx="3" fill="#B87338" opacity="0.92"/>
+  <text x="701" y="148" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9B7685">Last 12 weeks activity cadence</text>
+</svg>

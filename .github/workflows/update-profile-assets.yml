@@ -1,0 +1,54 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    # Refresh weather, stats, streak, activity wave, and snake every 6 hours
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-assets
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate burgundy animated SVGs (Tiny Room, Stats, Languages, Streak, Activity Wave)
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          GITHUB_USERNAME: NataaNK
+        run: python3 scripts/generate_assets.py
+
+      - name: Generate burgundy contribution snake (Dark & Light)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: NataaNK
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_dots=#23131A,#4A182B,#7B2040,#B2335A,#E26D8A&color_snake=#F2C9A0
+            assets/snake-light.svg?palette=github-light&color_dots=#F2E4E9,#E5B5C5,#C46885,#9B2C4E,#5C142B&color_snake=#881337
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+
+      - name: Commit and push updated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh animated profile assets"
+          git push

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 206" width="412" height="206" role="img" aria-label="Natalia GitHub Stats">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B87338"/>
+      <stop offset="50%" stop-color="#C42E58"/>
+      <stop offset="100%" stop-color="#8C1D3D"/>
+    </linearGradient>
+    <style>
+      .ring-anim {
+        stroke-dasharray: 251.3;
+        stroke-dashoffset: 251.3;
+        animation: ringFill 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes ringFill {
+        to { stroke-dashoffset: 20.1; }
+      }
+      .fade-row { opacity: 0; animation: fadeIn 0.6s ease forwards; }
+      @keyframes fadeIn { to { opacity: 1; } }
+      .rank-pulse { animation: rpulse 3.2s ease-in-out infinite; }
+      @keyframes rpulse { 0%,100% { opacity: 0.92; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="410" height="204" rx="12" fill="#FFFFFF" stroke="#E5C8D2" stroke-width="1.5"/>
+  <rect x="1" y="1" width="410" height="4" rx="2" fill="url(#ringGrad)"/>
+
+  <text x="20" y="34" font-size="13.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" letter-spacing="1" fill="#C42E58">GITHUB STATS</text>
+  <text x="392" y="33" text-anchor="end" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#9B7685">PRIVATE + PUBLIC</text>
+  <line x1="20" y1="44" x2="392" y2="44" stroke="#EEDAE1" stroke-width="1"/>
+
+  <g class="fade-row" style="animation-delay:0.00s"><circle cx="24" cy="62" r="3" fill="#C42E58"/><text x="35" y="66" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">Total Contributions</text><text x="248" y="66" text-anchor="end" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#261019">1,295</text></g><g class="fade-row" style="animation-delay:0.12s"><circle cx="24" cy="88" r="3" fill="#C42E58"/><text x="35" y="92" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">2026 Contributions</text><text x="248" y="92" text-anchor="end" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#261019">510</text></g><g class="fade-row" style="animation-delay:0.24s"><circle cx="24" cy="114" r="3" fill="#C42E58"/><text x="35" y="118" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">Merged Pull Requests</text><text x="248" y="118" text-anchor="end" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#261019">210</text></g><g class="fade-row" style="animation-delay:0.36s"><circle cx="24" cy="140" r="3" fill="#C42E58"/><text x="35" y="144" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">PR Code Reviews</text><text x="248" y="144" text-anchor="end" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#261019">86</text></g><g class="fade-row" style="animation-delay:0.48s"><circle cx="24" cy="166" r="3" fill="#C42E58"/><text x="35" y="170" font-size="12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#6E4958">Active Days</text><text x="248" y="170" text-anchor="end" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#261019">122d</text></g>
+
+  <!-- Animated Rank Ring -->
+  <g transform="translate(332, 122)">
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#F4DEE6" stroke-width="7"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="url(#ringGrad)" stroke-width="7"
+            stroke-linecap="round" transform="rotate(-90)" class="ring-anim"/>
+    <text x="0" y="6" text-anchor="middle" font-size="26" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="800" fill="#261019" class="rank-pulse">S</text>
+    <text x="0" y="22" text-anchor="middle" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1" fill="#B87338">RANK</text>
+  </g>
+</svg>

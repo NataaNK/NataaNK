@@ -1,0 +1,32 @@
+{
+  "merged_prs": 210,
+  "reviewed_prs": 86,
+  "languages": [
+    {
+      "name": "Python",
+      "pct": 46.5
+    },
+    {
+      "name": "HCL",
+      "pct": 23.8
+    },
+    {
+      "name": "Jupyter Notebook",
+      "pct": 17.8
+    },
+    {
+      "name": "TypeScript",
+      "pct": 4.7
+    },
+    {
+      "name": "Shell",
+      "pct": 2.0
+    },
+    {
+      "name": "Go",
+      "pct": 1.0
+    }
+  ],
+  "stars": 13,
+  "non_fork_repos": 49
+}

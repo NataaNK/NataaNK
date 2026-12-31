@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210" role="img" aria-label="16-Week Contribution Activity Wave">
+  <defs>
+    <linearGradient id="waveLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C42E58"/>
+      <stop offset="50%" stop-color="#F27999"/>
+      <stop offset="100%" stop-color="#F3C69F"/>
+    </linearGradient>
+    <linearGradient id="waveArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F27999" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C42E58" stop-opacity="0.02"/>
+    </linearGradient>
+    <style>
+      .wave-stroke {
+        stroke-dasharray: 1400;
+        stroke-dashoffset: 1400;
+        animation: drawWave 2.0s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes drawWave { to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="208" rx="12" fill="#190C13" stroke="#4D1D31" stroke-width="1.5"/>
+
+  <text x="24" y="32" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" letter-spacing="1" fill="#F27999">CONTRIBUTION ACTIVITY WAVE</text>
+  <text x="816" y="31" text-anchor="end" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">LAST 16 WEEKS · WEEKLY TOTALS (PRIVATE + PUBLIC)</text>
+
+  <line x1="52" y1="168.0" x2="808" y2="168.0" stroke="#331623" stroke-dasharray="3,4"/><text x="42" y="171.5" text-anchor="end" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">0</text><line x1="52" y1="113.0" x2="808" y2="113.0" stroke="#331623" stroke-dasharray="3,4"/><text x="42" y="116.5" text-anchor="end" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">10</text><line x1="52" y1="58.0" x2="808" y2="58.0" stroke="#331623" stroke-dasharray="3,4"/><text x="42" y="61.5" text-anchor="end" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">20</text>
+
+  <path d="M 52.0 162.5 C 77.2 162.5, 77.2 157.0, 102.4 157.0 C 127.6 157.0, 127.6 102.0, 152.8 102.0 C 178.0 102.0, 178.0 124.0, 203.2 124.0 C 228.4 124.0, 228.4 151.5, 253.6 151.5 C 278.8 151.5, 278.8 157.0, 304.0 157.0 C 329.2 157.0, 329.2 157.0, 354.4 157.0 C 379.6 157.0, 379.6 168.0, 404.8 168.0 C 430.0 168.0, 430.0 146.0, 455.2 146.0 C 480.4 146.0, 480.4 146.0, 505.6 146.0 C 530.8 146.0, 530.8 58.0, 556.0 58.0 C 581.2 58.0, 581.2 91.0, 606.4 91.0 C 631.6 91.0, 631.6 151.5, 656.8 151.5 C 682.0 151.5, 682.0 140.5, 707.2 140.5 C 732.4 140.5, 732.4 168.0, 757.6 168.0 C 782.8 168.0, 782.8 58.0, 808.0 58.0 L 808.0 168.0 L 52.0 168.0 Z" fill="url(#waveArea)"/>
+  <path d="M 52.0 162.5 C 77.2 162.5, 77.2 157.0, 102.4 157.0 C 127.6 157.0, 127.6 102.0, 152.8 102.0 C 178.0 102.0, 178.0 124.0, 203.2 124.0 C 228.4 124.0, 228.4 151.5, 253.6 151.5 C 278.8 151.5, 278.8 157.0, 304.0 157.0 C 329.2 157.0, 329.2 157.0, 354.4 157.0 C 379.6 157.0, 379.6 168.0, 404.8 168.0 C 430.0 168.0, 430.0 146.0, 455.2 146.0 C 480.4 146.0, 480.4 146.0, 505.6 146.0 C 530.8 146.0, 530.8 58.0, 556.0 58.0 C 581.2 58.0, 581.2 91.0, 606.4 91.0 C 631.6 91.0, 631.6 151.5, 656.8 151.5 C 682.0 151.5, 682.0 140.5, 707.2 140.5 C 732.4 140.5, 732.4 168.0, 757.6 168.0 C 782.8 168.0, 782.8 58.0, 808.0 58.0" fill="none" stroke="url(#waveLine)" stroke-width="2.8" stroke-linecap="round" class="wave-stroke"/>
+
+  <circle cx="52.0" cy="162.5" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="102.4" cy="157.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="152.8" cy="102.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="203.2" cy="124.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="253.6" cy="151.5" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="304.0" cy="157.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="354.4" cy="157.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="404.8" cy="168.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="455.2" cy="146.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="505.6" cy="146.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="556.0" cy="58.0" r="4.5" fill="#F3C69F" stroke="#190C13" stroke-width="1.5"/><text x="556.0" y="48.0" text-anchor="middle" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#F3C69F">20</text><circle cx="606.4" cy="91.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="656.8" cy="151.5" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="707.2" cy="140.5" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="757.6" cy="168.0" r="3.0" fill="#F27999" stroke="#190C13" stroke-width="1.5"/><circle cx="808.0" cy="58.0" r="4.5" fill="#F3C69F" stroke="#190C13" stroke-width="1.5"/><text x="808.0" y="48.0" text-anchor="middle" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="#F3C69F">20</text>
+  <text x="52.0" y="190" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">09-11</text><text x="203.2" y="190" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">10-02</text><text x="354.4" y="190" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">10-23</text><text x="505.6" y="190" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">11-13</text><text x="656.8" y="190" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">12-04</text><text x="808.0" y="190" text-anchor="middle" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#8A6574">12-25</text>
+</svg>
